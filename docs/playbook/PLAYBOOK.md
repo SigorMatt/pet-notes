@@ -2,7 +2,7 @@
 
 pipeline: main
 repo: SigorMatt/pet-notes
-room: 0
+room: 1
 test: python3 -m unittest discover -s tests -t . -v
 
 Owned by the architect; the lead reads it and acts on it. Every item has testable acceptance criteria that a cloud machine can check (4 CPUs, 16 GB, no GPU, internet only through the allowlist). Anything else is marked as a manual check for Matthew.
